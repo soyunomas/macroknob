@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "device": {
+    "vid": "0x1189",
+    "pid": "0x8890",
+    "layout": "6keys-1knob"
+  },
+  "profileName": "Example",
+  "slots": {
+    "K1": {
+      "type": "shortcut",
+      "label": "Copy",
+      "shortcut": {
+        "modifiers": ["Ctrl"],
+        "key": "C"
+      }
+    },
+    "K2": {
+      "type": "shortcut",
+      "label": "Paste",
+      "shortcut": {
+        "modifiers": ["Ctrl"],
+        "key": "V"
+      }
+    },
+    "K3": {
+      "type": "none",
+      "label": ""
+    },
+    "K4": {
+      "type": "none",
+      "label": ""
+    },
+    "K5": {
+      "type": "none",
+      "label": ""
+    },
+    "K6": {
+      "type": "none",
+      "label": ""
+    },
+    "knob_ccw": {
+      "type": "media",
+      "label": "Volume Down",
+      "media": "volume_down"
+    },
+    "knob_press": {
+      "type": "shortcut",
+      "label": "Enter",
+      "shortcut": {
+        "modifiers": [],
+        "key": "Enter"
+      }
+    },
+    "knob_cw": {
+      "type": "media",
+      "label": "Volume Up",
+      "media": "volume_up"
+    }
+  }
+}

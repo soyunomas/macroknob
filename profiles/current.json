@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "device": {
+    "vid": "0x1189",
+    "pid": "0x8890",
+    "layout": "6keys-1knob"
+  },
+  "profileName": "Current",
+  "slots": {
+    "K1": {
+      "type": "shortcut",
+      "label": "Ctrl+C",
+      "shortcut": {
+        "modifiers": [
+          "Ctrl"
+        ],
+        "key": "C"
+      }
+    },
+    "K2": {
+      "type": "shortcut",
+      "label": "Bloquear Sesión",
+      "shortcut": {
+        "modifiers": [
+          "Ctrl",
+          "Alt"
+        ],
+        "key": "L"
+      }
+    },
+    "K3": {
+      "type": "shortcut",
+      "label": "Abrir terminal",
+      "shortcut": {
+        "modifiers": [
+          "Ctrl",
+          "Alt"
+        ],
+        "key": "T"
+      }
+    },
+    "K4": {
+      "type": "none",
+      "label": ""
+    },
+    "K5": {
+      "type": "none",
+      "label": ""
+    },
+    "K6": {
+      "type": "none",
+      "label": ""
+    },
+    "knob_ccw": {
+      "type": "media",
+      "label": "volume_down",
+      "media": "volume_down"
+    },
+    "knob_cw": {
+      "type": "media",
+      "label": "volume_up",
+      "media": "volume_up"
+    },
+    "knob_press": {
+      "type": "media",
+      "label": "mute",
+      "media": "mute"
+    }
+  }
+}
