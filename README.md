@@ -4,7 +4,7 @@
 
 Configurador en Go para macropads USB `VID 0x1189 / PID 0x8890`, variante **6 botones + 1 knob**.
 
-Permite configurar el dispositivo por comandos o desde una GUI local en navegador, guardar perfiles JSON, simular la subida y grabar la configuración real por USB en Linux.
+Permite configurar el dispositivo por comandos o desde una GUI local en navegador, guardar perfiles JSON, revisar los paquetes antes de escribir y grabar la configuración por USB en Linux.
 
 **CLI + GUI local + USB real**, sin depender del software del vendedor.
 
